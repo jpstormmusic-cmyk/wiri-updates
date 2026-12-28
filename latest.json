@@ -1,8 +1,8 @@
 {
-  "version": "0.3.3",
+  "version": "0.3.4",
   "date": "2026-12-28",
-  "notes": "Plugin picker sorted by category. Auto Mix asks how far it may go (only the balance, adjust my plugins, or full mix). Auto Master picks the glue compressor that suits your song, tried by ear.",
-  "windows": "https://github.com/jpstormmusic-cmyk/wiri-updates/releases/download/v0.3.3/Wiri-Setup-0.3.3.exe",
-  "mac": "https://github.com/jpstormmusic-cmyk/wiri-updates/releases/download/v0.3.3/Wiri-Mac-0.3.3.zip",
+  "notes": "Wiri in English, German and Spanish, and the user guide in all three languages (Help > User Guide).",
+  "windows": "https://github.com/jpstormmusic-cmyk/wiri-updates/releases/download/v0.3.4/Wiri-Setup-0.3.4.exe",
+  "mac": "https://github.com/jpstormmusic-cmyk/wiri-updates/releases/download/v0.3.4/Wiri-Mac-0.3.4.zip",
   "page": "https://github.com/jpstormmusic-cmyk/wiri-updates/releases/latest"
 }
