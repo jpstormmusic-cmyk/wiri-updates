@@ -1,8 +1,8 @@
 {
-  "version": "0.3.1",
+  "version": "0.3.2",
   "date": "2026-12-28",
-  "notes": "Auto Mix and Auto Master work with your own plugins or Wiri's built-in EQ, compressor and limiter. Safer A/B. User guide included.",
-  "windows": "https://github.com/jpstormmusic-cmyk/wiri-updates/releases/download/v0.3.1/Wiri-Setup-0.3.1.exe",
-  "mac": "https://github.com/jpstormmusic-cmyk/wiri-updates/releases/download/v0.3.1/Wiri-Mac-0.3.1.zip",
+  "notes": "Wiri now tells you when a new version is ready. The User Guide comes with Wiri (Help > User Guide).",
+  "windows": "https://github.com/jpstormmusic-cmyk/wiri-updates/releases/download/v0.3.2/Wiri-Setup-0.3.2.exe",
+  "mac": "https://github.com/jpstormmusic-cmyk/wiri-updates/releases/download/v0.3.2/Wiri-Mac-0.3.2.zip",
   "page": "https://github.com/jpstormmusic-cmyk/wiri-updates/releases/latest"
 }
